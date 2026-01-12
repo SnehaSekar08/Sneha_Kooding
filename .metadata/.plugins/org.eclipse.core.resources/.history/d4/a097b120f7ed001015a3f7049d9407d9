@@ -1,0 +1,35 @@
+package c.org.test;
+
+
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+import b.org.pages.SignUpPage;
+
+public class SignUpTest extends MainClass
+{
+	SignUpPage signup;
+	SoftAssert s;
+	
+	@BeforeMethod
+	public void initObj()
+	{
+		signup = new SignUpPage(driver);
+	}
+	
+	@Test
+	public void visibility()
+	{
+		signup.visibletxt();
+		s.assertTrue(signup.visibletxt(), "SignUp text is not clickable");
+		s.assertAll();
+	}
+	@Test
+	public void clicker() throws InterruptedException
+	{
+		Thread.sleep(1000);
+		s.assertTrue(signup.clicktext(),"SignUp text is not clickable");
+	}
+}
+ 

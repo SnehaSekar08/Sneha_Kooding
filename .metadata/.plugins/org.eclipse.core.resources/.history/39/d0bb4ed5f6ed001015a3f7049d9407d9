@@ -1,0 +1,28 @@
+package c.org.test;
+
+
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+import b.org.pages.SignUpPage;
+
+public class SignUpTest extends MainClass
+{
+	
+	@Test
+	public void visibility()
+	{
+		SignUpPage obj1 = new SignUpPage(driver);
+		SoftAssert s1 = new SoftAssert();
+		s1.assertTrue(obj1.visibletxt(), "SignUp text is not visible");
+		s1.assertAll();
+	}
+	@Test
+	public void clicker()
+	{
+		SignUpPage obj2 = new SignUpPage(driver);
+		SoftAssert s2 = new SoftAssert();
+		s2.assertTrue(obj2.clicktext(),"SignUp text is not clickable");
+	}
+}
+ 

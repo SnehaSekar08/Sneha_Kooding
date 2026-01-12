@@ -1,0 +1,132 @@
+package a.org.base;
+
+import java.util.concurrent.TimeUnit;
+
+import org.openqa.selenium.JavascriptExecutor;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+import org.testng.asserts.SoftAssert;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class BaseClass 
+{
+	protected  WebDriver driver;
+	static JavascriptExecutor js;
+	public static SoftAssert soft;
+	
+	public void initializeDriver(String browser_name,int sec)
+	{
+		if(browser_name.equalsIgnoreCase("chrome"))
+		{
+			WebDriverManager.chromedriver().setup();
+			driver = new ChromeDriver();
+			driver.manage().window().maximize();
+			driver.manage().timeouts().implicitlyWait(sec, TimeUnit.SECONDS);
+		}
+		else if(browser_name.equalsIgnoreCase("edge"))
+		{
+			WebDriverManager.edgedriver().setup();
+			driver = new EdgeDriver();
+			driver.manage().window().maximize();
+			driver.manage().timeouts().implicitlyWait(sec, TimeUnit.SECONDS);
+		}
+	}
+	
+	
+	
+	public void websiteLaunch(String url)
+	{
+		driver.get(url);
+	}
+	
+	
+	
+	public void windowMaximize()
+	{
+		driver.manage().window().maximize();
+	}
+	
+	
+	public boolean visibilityCheck(WebElement ref)
+	{
+		return ref.isDisplayed();
+	}
+	
+	public boolean enableCheck(WebElement ref)
+	{
+		boolean enable = ref.isEnabled();
+		if(enable)
+		{
+			ref.click();
+		}
+		return enable;
+	}
+	
+	
+	public void selectedCheck(WebElement ref)
+	{
+		boolean selected = ref.isSelected();
+		if(selected)
+		{
+			ref.click();
+		}
+		else
+		{
+			ref.click();
+		}
+	}
+	
+	
+	public static void passValue(WebElement ref,String value)
+	{
+		ref.sendKeys(value);
+	}
+	
+	public void clickExecutor(WebElement ref)
+	{
+		js = (JavascriptExecutor)driver;
+		js.executeScript("arguments[0].click()", ref);
+	}
+	
+	public void toQuite()
+	{
+		driver.quit();
+	}
+	
+	public void navigationCommand(String action)
+	{
+		if(action.equalsIgnoreCase("refresh"))
+		{
+			driver.navigate().refresh();
+		}
+		else if(action.equalsIgnoreCase("forward"))
+		{
+			driver.navigate().forward();
+		}
+		else if(action.equalsIgnoreCase("back"))
+		{
+			driver.navigate().back();
+		}
+	}
+	
+	public String getAttribute(WebElement ref, String attribute)
+	{
+		return ref.getAttribute(attribute);
+	}
+	
+	public void clicking(WebElement ref)
+	{
+		ref.click();
+	}
+	
+	public void getmsg(WebElement ref)
+	{
+		ref.getText();
+	}
+
+}
+
+

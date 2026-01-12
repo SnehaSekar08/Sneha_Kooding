@@ -1,0 +1,19 @@
+package c.org.test;
+
+import org.testng.annotations.Test;
+
+
+import a.org.base.BaseClass;
+import b.org.pages.SignUpPage;
+
+public class SignUpTest extends BaseClass
+{
+	static SignUpPage obj1 = new SignUpPage();
+	
+	@Test
+	public static void visibility()
+	{
+		visibilityCheck(obj1.signuptext(), "signuptext");
+		
+	}
+}

@@ -1,0 +1,24 @@
+package c.org.test;
+
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
+
+import a.org.base.BaseClass;
+
+public class MainClass extends BaseClass
+{
+	@BeforeClass
+	public static void setup()
+	{
+		browserLaunch("chrome");
+	}
+	
+	@BeforeMethod
+	public static void websiteLaunch()
+	{
+		websiteLaunch("https://www.kooding.com/");
+	}
+	
+	
+
+}

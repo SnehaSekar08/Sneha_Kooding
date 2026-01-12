@@ -1,0 +1,32 @@
+package c.org.test;
+
+import org.testng.annotations.AfterClass;
+
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeMethod;
+
+import a.org.base.BaseClass;
+
+public class MainClass extends BaseClass
+{
+	@BeforeClass
+	public void setup()
+	{
+		initializeDriver("chrome",5);
+	}
+	
+	@BeforeMethod
+	public void openApplication()
+	{
+		websiteLaunch("https://www.kooding.com/");
+	}
+	
+	
+	@AfterClass
+	public void close()
+	{
+		toQuite();
+	}
+	
+
+}
