@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <parameter name="first_name" value="Sneha"></parameter>
+  <parameter name="last_name" value="Sekar"></parameter>
+  <parameter name="email" value="g@gmail.com"></parameter>
+  <parameter name="psw" value="Sneha@2003"></parameter>
+  <parameter name="dob" value="11132003"></parameter>
+  <parameter name="invalid_email" value="snehasekar"></parameter>
+  <parameter name="wrong_email" value="s888@gamil.com"></parameter>
+  <parameter name = "re_email" value = "hello@gmail.com"></parameter>
+  <parameter name="less_psw" value="12345"></parameter>
+  <parameter name="invalid_dob" value="01142026"></parameter>
+  <classes>
+  <class name="c.org.test.MainClass"></class>
+  <class name="c.org.test.SignUpTest"></class>
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

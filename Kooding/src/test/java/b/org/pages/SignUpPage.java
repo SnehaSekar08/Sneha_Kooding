@@ -1,6 +1,6 @@
 package b.org.pages;
 
-import org.openqa.selenium.By;
+
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -71,7 +71,7 @@ public class SignUpPage extends BaseClass
 	@FindBy(xpath = "//div[contains(text(),'First name is ')]")
 	public WebElement f_name_err_msg;
 	
-	@FindBy(xpath = "//div[contains(text(),'Last name is ')]")
+	@FindBy(xpath = "//div[contains(text(),'Last name is')]")
 	public WebElement l_name_err_msg;
 	
 	@FindBy(xpath = "//div[contains(text(),'Please enter a valid ')]")
@@ -79,6 +79,12 @@ public class SignUpPage extends BaseClass
 	
 	@FindBy(xpath="//div[contains(text(),'Please fill in all required ')]")
 	public WebElement email_fill_err_msg;
+	
+	@FindBy(xpath=("//div[text()='Password must have at least 6 characters.']"))
+	public WebElement psw_err_msg;		
+	
+	@FindBy(xpath="//div[contains(text(),'Please enter a valid ')]")
+	public WebElement dob_err_msg;
 	
 	
 	public boolean visibletxt()

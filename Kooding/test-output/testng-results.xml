@@ -1,62 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="16" passed="1" failed="9" skipped="6">
+<testng-results ignored="0" total="60" passed="57" failed="3" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-11T19:17:07 IST" name="Suite" finished-at="2026-01-11T19:21:30 IST" duration-ms="263006">
+  <suite started-at="2026-02-03T11:06:32 IST" name="Suite" finished-at="2026-02-03T11:13:10 IST" duration-ms="398114">
     <groups>
     </groups>
-    <test started-at="2026-01-11T19:17:07 IST" name="Test" finished-at="2026-01-11T19:21:30 IST" duration-ms="263006">
-      <class name="c.org.test.SignUpTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:17:07 IST" name="setup" finished-at="2026-01-11T19:21:29 IST" duration-ms="261598" status="PASS">
+    <test started-at="2026-02-03T11:06:32 IST" name="Test" finished-at="2026-02-03T11:13:10 IST" duration-ms="398114">
+      <class name="c.org.test.SignInTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:10:44 IST" name="setup" finished-at="2026-02-03T11:11:14 IST" duration-ms="29354" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="initObj" finished-at="2026-01-11T19:21:29 IST" duration-ms="62" status="PASS">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="initObj" finished-at="2026-02-03T11:11:14 IST" duration-ms="3" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method signature="KOD_01()[pri:1, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="KOD_01" finished-at="2026-01-11T19:21:29 IST" duration-ms="34" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchWindowException">
+        <test-method signature="kod_40()[pri:1, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="kod_40" finished-at="2026-02-03T11:11:14 IST" duration-ms="57" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_40 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="finalAct" finished-at="2026-02-03T11:11:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="initObj" finished-at="2026-02-03T11:11:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_41()[pri:2, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="kod_41" finished-at="2026-02-03T11:11:14 IST" duration-ms="118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_41 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="finalAct" finished-at="2026-02-03T11:11:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="initObj" finished-at="2026-02-03T11:11:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_42()[pri:3, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:14 IST" name="kod_42" finished-at="2026-02-03T11:11:15 IST" duration-ms="1033" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_42 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="finalAct" finished-at="2026-02-03T11:11:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="initObj" finished-at="2026-02-03T11:11:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_43()[pri:4, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="kod_43" finished-at="2026-02-03T11:11:15 IST" duration-ms="54" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_43 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="finalAct" finished-at="2026-02-03T11:11:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_44(java.lang.String)[pri:5, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="kod_44" finished-at="2026-02-03T11:11:15 IST" duration-ms="231" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kl@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_44 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="initObj" finished-at="2026-02-03T11:11:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="finalAct" finished-at="2026-02-03T11:11:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_45()[pri:6, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="kod_45" finished-at="2026-02-03T11:11:15 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_45 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="initObj" finished-at="2026-02-03T11:11:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="finalAct" finished-at="2026-02-03T11:11:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="initObj" finished-at="2026-02-03T11:11:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_46(java.lang.String)[pri:7, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:15 IST" name="kod_46" finished-at="2026-02-03T11:11:16 IST" duration-ms="149" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_46 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="finalAct" finished-at="2026-02-03T11:11:16 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_47()[pri:8, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="kod_47" finished-at="2026-02-03T11:11:16 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_47 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="initObj" finished-at="2026-02-03T11:11:16 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="finalAct" finished-at="2026-02-03T11:11:16 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="initObj" finished-at="2026-02-03T11:11:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_48()[pri:9, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="kod_48" finished-at="2026-02-03T11:11:16 IST" duration-ms="169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_48 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="finalAct" finished-at="2026-02-03T11:11:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="initObj" finished-at="2026-02-03T11:11:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_49(java.lang.String,java.lang.String)[pri:10, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:16 IST" name="kod_49" finished-at="2026-02-03T11:11:43 IST" duration-ms="26818" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[hgy@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
             <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//a[contains(text(),'Sign In / ')]}]]>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[@class='account']' (tried for 20 second(s) with 500 milliseconds interval)]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//a[contains(text(),'Sign In / ')]}
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
-at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.isDisplayed(Unknown Source)
-at a.org.base.BaseClass.visibilityCheck(BaseClass.java:60)
-at b.org.pages.SignUpPage.visibletxt(SignUpPage.java:86)
-at c.org.test.SignUpTest.KOD_01(SignUpTest.java:34)
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //a[@class='account']' (tried for 20 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at a.org.base.BaseClass.expliWait(BaseClass.java:170)
+at c.org.test.SignInTest.kod_49(SignInTest.java:100)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -83,43 +186,15 @@ at org.testng.TestNG.run(TestNG.java:1079)
 at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- KOD_01 -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="initObj" finished-at="2026-01-11T19:21:29 IST" duration-ms="5" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="finalact" finished-at="2026-01-11T19:21:29 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- finalact -->
-        <test-method signature="KOD_02()[pri:2, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="KOD_02" finished-at="2026-01-11T19:21:29 IST" duration-ms="9" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchWindowException">
-            <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//a[@class='account']"}
+  (Session info: chrome=144.0.7559.110)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+System info: host: 'LAPTOP-O80I609Q', ip: '10.164.25.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//a[contains(text(),'Sign In / ')]}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//a[contains(text(),'Sign In / ')]}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55519}, goog:processID: 13060, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c29caf468702860d094cce8438896b84
+*** Element info: {Using=xpath, value=//a[@class='account']}
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
@@ -135,10 +210,69 @@ at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.isEnabled(Unknown Source)
-at a.org.base.BaseClass.enableCheck(BaseClass.java:65)
-at b.org.pages.SignUpPage.clicktext(SignUpPage.java:90)
-at c.org.test.SignUpTest.KOD_02(SignUpTest.java:41)
+at jdk.proxy2/jdk.proxy2.$Proxy14.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 28 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_49 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:43 IST" name="finalAct" finished-at="2026-02-03T11:11:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:43 IST" name="initObj" finished-at="2026-02-03T11:11:43 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_50(java.lang.String)[pri:11, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:43 IST" name="kod_50" finished-at="2026-02-03T11:11:54 IST" duration-ms="10849" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_50 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:54 IST" name="finalAct" finished-at="2026-02-03T11:11:54 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:54 IST" name="initObj" finished-at="2026-02-03T11:11:54 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_51(java.lang.String,java.lang.String)[pri:12, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:11:54 IST" name="kod_51" finished-at="2026-02-03T11:12:26 IST" duration-ms="32742" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kl@gmail.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[sasmndkh]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[contains(text(),'Sorry email or password incorrect.')]' (tried for 15 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //div[contains(text(),'Sorry email or password incorrect.')]' (tried for 15 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:95)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:272)
+at a.org.base.BaseClass.expliWait(BaseClass.java:170)
+at c.org.test.SignInTest.kod_51(SignInTest.java:135)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -165,39 +299,15 @@ at org.testng.TestNG.run(TestNG.java:1079)
 at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
 at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- KOD_02 -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="finalact" finished-at="2026-01-11T19:21:29 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- finalact -->
-        <test-method signature="KOD_03()[pri:3, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="KOD_03" finished-at="2026-01-11T19:21:29 IST" duration-ms="12" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchWindowException">
-            <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//div[contains(text(),'Sorry email or password incorrect.')]"}
+  (Session info: chrome=144.0.7559.110)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+System info: host: 'LAPTOP-O80I609Q', ip: '10.164.25.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//span[@class='signup-title']}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//span[@class='signup-title']}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55519}, goog:processID: 13060, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c29caf468702860d094cce8438896b84
+*** Element info: {Using=xpath, value=//div[contains(text(),'Sorry email or password incorrect.')]}
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
@@ -213,69 +323,120 @@ at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.isEnabled(Unknown Source)
-at a.org.base.BaseClass.enableCheck(BaseClass.java:65)
-at b.org.pages.SignUpPage.signupclk(SignUpPage.java:94)
-at c.org.test.SignUpTest.KOD_03(SignUpTest.java:48)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+at jdk.proxy2/jdk.proxy2.$Proxy14.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:314)
+at org.openqa.selenium.support.ui.ExpectedConditions.access$000(ExpectedConditions.java:43)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:300)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:297)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:249)
+... 28 more
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- KOD_03 -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="initObj" finished-at="2026-01-11T19:21:29 IST" duration-ms="0" status="PASS">
+        </test-method> <!-- kod_51 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:26 IST" name="finalAct" finished-at="2026-02-03T11:12:26 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:26 IST" name="initObj" finished-at="2026-02-03T11:12:26 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method signature="KOD_04()[pri:4, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="KOD_04" finished-at="2026-01-11T19:21:29 IST" duration-ms="12" status="FAIL">
-          <exception class="org.openqa.selenium.NoSuchWindowException">
+        <test-method signature="kod_52(java.lang.String)[pri:13, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:26 IST" name="kod_52" finished-at="2026-02-03T11:12:38 IST" duration-ms="11744" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kl@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_52 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:38 IST" name="finalAct" finished-at="2026-02-03T11:12:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:38 IST" name="initObj" finished-at="2026-02-03T11:12:38 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_53()[pri:14, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:38 IST" name="kod_53" finished-at="2026-02-03T11:12:38 IST" duration-ms="44" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_53 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:38 IST" name="finalAct" finished-at="2026-02-03T11:12:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_54()[pri:15, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:38 IST" name="kod_54" finished-at="2026-02-03T11:12:41 IST" duration-ms="2864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_54 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:38 IST" name="initObj" finished-at="2026-02-03T11:12:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="finalAct" finished-at="2026-02-03T11:12:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_55()[pri:16, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="kod_55" finished-at="2026-02-03T11:12:41 IST" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_55 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="initObj" finished-at="2026-02-03T11:12:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="finalAct" finished-at="2026-02-03T11:12:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="initObj" finished-at="2026-02-03T11:12:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_56()[pri:17, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="kod_56" finished-at="2026-02-03T11:12:41 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_56 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="finalAct" finished-at="2026-02-03T11:12:41 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_57(java.lang.String)[pri:18, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="kod_57" finished-at="2026-02-03T11:12:46 IST" duration-ms="5174" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kl@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.NoSuchElementException">
             <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
+              <![CDATA[no such element: Unable to locate element: {"method":"css selector","selector":"#user\-login"}
+  (Session info: chrome=144.0.7559.110)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+System info: host: 'LAPTOP-O80I609Q', ip: '10.164.25.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=id, value=formSignUp}]]>
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55519}, goog:processID: 13060, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c29caf468702860d094cce8438896b84
+*** Element info: {Using=id, value=user-login}]]>
             </message>
             <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#user\-login"}
+  (Session info: chrome=144.0.7559.110)
+For documentation on this error, please visit: https://www.seleniumhq.org/exceptions/no_such_element.html
 Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
+System info: host: 'LAPTOP-O80I609Q', ip: '10.164.25.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=id, value=formSignUp}
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 144.0.7559.110, chrome: {chromedriverVersion: 144.0.7559.109 (6a8d5e49388..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55519}, goog:processID: 13060, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c29caf468702860d094cce8438896b84
+*** Element info: {Using=id, value=user-login}
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
@@ -291,10 +452,8 @@ at org.openqa.selenium.By$ById.findElement(By.java:188)
 at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
 at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.isDisplayed(Unknown Source)
-at a.org.base.BaseClass.visibilityCheck(BaseClass.java:60)
-at b.org.pages.SignUpPage.reqField(SignUpPage.java:98)
-at c.org.test.SignUpTest.KOD_04(SignUpTest.java:55)
+at jdk.proxy2/jdk.proxy2.$Proxy14.getAttribute(Unknown Source)
+at c.org.test.SignInTest.kod_57(SignInTest.java:186)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
 at java.base/java.lang.reflect.Method.invoke(Method.java:565)
 at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
@@ -323,27 +482,322 @@ at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
 at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
 ]]>
             </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_57 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:41 IST" name="initObj" finished-at="2026-02-03T11:12:41 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:46 IST" name="finalAct" finished-at="2026-02-03T11:12:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_58()[pri:19, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:46 IST" name="kod_58" finished-at="2026-02-03T11:12:46 IST" duration-ms="115" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_58 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:46 IST" name="initObj" finished-at="2026-02-03T11:12:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:46 IST" name="finalAct" finished-at="2026-02-03T11:12:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:46 IST" name="initObj" finished-at="2026-02-03T11:12:46 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_59(java.lang.String)[pri:20, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:12:46 IST" name="kod_59" finished-at="2026-02-03T11:13:03 IST" duration-ms="16198" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[hgy@gmail.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_59 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:13:03 IST" name="finalAct" finished-at="2026-02-03T11:13:03 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:13:03 IST" name="initObj" finished-at="2026-02-03T11:13:03 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_60()[pri:21, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:13:03 IST" name="kod_60" finished-at="2026-02-03T11:13:09 IST" duration-ms="6827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_60 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:13:09 IST" name="finalAct" finished-at="2026-02-03T11:13:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="close()[pri:0, instance:c.org.test.SignInTest@55182842]" started-at="2026-02-03T11:13:09 IST" name="close" finished-at="2026-02-03T11:13:10 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- c.org.test.SignInTest -->
+      <class name="c.org.test.SearchBarTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:02 IST" name="setup" finished-at="2026-02-03T11:09:15 IST" duration-ms="12831" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="initObj" finished-at="2026-02-03T11:09:15 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_21()[pri:1, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="kod_21" finished-at="2026-02-03T11:09:15 IST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_21 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="finalact" finished-at="2026-02-03T11:09:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="initObj" finished-at="2026-02-03T11:09:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_22(java.lang.String)[pri:2, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="kod_22" finished-at="2026-02-03T11:09:15 IST" duration-ms="44" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[placeholder]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_22 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="finalact" finished-at="2026-02-03T11:09:15 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method signature="kod_23(java.lang.String)[pri:3, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="kod_23" finished-at="2026-02-03T11:09:24 IST" duration-ms="9124" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Coat]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_23 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:15 IST" name="initObj" finished-at="2026-02-03T11:09:15 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:24 IST" name="finalact" finished-at="2026-02-03T11:09:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method signature="kod_24(java.lang.String)[pri:4, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:24 IST" name="kod_24" finished-at="2026-02-03T11:09:27 IST" duration-ms="3013" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Coa]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_24 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:24 IST" name="initObj" finished-at="2026-02-03T11:09:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:27 IST" name="finalact" finished-at="2026-02-03T11:09:27 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:27 IST" name="initObj" finished-at="2026-02-03T11:09:27 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_25(java.lang.String)[pri:5, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:27 IST" name="kod_25" finished-at="2026-02-03T11:09:30 IST" duration-ms="3132" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Coa]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_25 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:30 IST" name="finalact" finished-at="2026-02-03T11:09:30 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:30 IST" name="initObj" finished-at="2026-02-03T11:09:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_26(java.lang.String)[pri:6, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:30 IST" name="kod_26" finished-at="2026-02-03T11:09:38 IST" duration-ms="7713" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Chilli paste]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_26 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:38 IST" name="finalact" finished-at="2026-02-03T11:09:38 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:38 IST" name="initObj" finished-at="2026-02-03T11:09:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_27(java.lang.String)[pri:7, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:38 IST" name="kod_27" finished-at="2026-02-03T11:09:46 IST" duration-ms="8126" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kodak]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_27 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:46 IST" name="finalact" finished-at="2026-02-03T11:09:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method signature="kod_28(java.lang.String)[pri:8, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:46 IST" name="kod_28" finished-at="2026-02-03T11:09:52 IST" duration-ms="5978" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kodak]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_28 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:46 IST" name="initObj" finished-at="2026-02-03T11:09:46 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:52 IST" name="finalact" finished-at="2026-02-03T11:09:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:52 IST" name="initObj" finished-at="2026-02-03T11:09:52 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_29(java.lang.String)[pri:9, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:52 IST" name="kod_29" finished-at="2026-02-03T11:09:55 IST" duration-ms="2566" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kodak]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_29 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="finalact" finished-at="2026-02-03T11:09:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method signature="kod_30()[pri:10, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="kod_30" finished-at="2026-02-03T11:09:55 IST" duration-ms="335" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_30 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="initObj" finished-at="2026-02-03T11:09:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="finalact" finished-at="2026-02-03T11:09:55 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method signature="kod_31()[pri:11, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="kod_31" finished-at="2026-02-03T11:09:55 IST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_31 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="initObj" finished-at="2026-02-03T11:09:55 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="finalact" finished-at="2026-02-03T11:09:55 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="close()[pri:0, instance:c.org.test.SearchBarTest@47eaca72]" started-at="2026-02-03T11:09:55 IST" name="close" finished-at="2026-02-03T11:09:56 IST" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- c.org.test.SearchBarTest -->
+      <class name="c.org.test.SignUpTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:32 IST" name="setup" finished-at="2026-02-03T11:06:47 IST" duration-ms="15356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="initObj" finished-at="2026-02-03T11:06:47 IST" duration-ms="42" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_01()[pri:1, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="KOD_01" finished-at="2026-02-03T11:06:47 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_01 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="finalact" finished-at="2026-02-03T11:06:47 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="initObj" finished-at="2026-02-03T11:06:47 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_02()[pri:2, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="KOD_02" finished-at="2026-02-03T11:06:47 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_02 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="finalact" finished-at="2026-02-03T11:06:47 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="initObj" finished-at="2026-02-03T11:06:47 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_03()[pri:3, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:47 IST" name="KOD_03" finished-at="2026-02-03T11:06:48 IST" duration-ms="550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_03 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:48 IST" name="finalact" finished-at="2026-02-03T11:06:48 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:48 IST" name="initObj" finished-at="2026-02-03T11:06:48 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_04()[pri:4, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:48 IST" name="KOD_04" finished-at="2026-02-03T11:06:48 IST" duration-ms="57" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_04 -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="finalact" finished-at="2026-01-11T19:21:29 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:48 IST" name="finalact" finished-at="2026-02-03T11:06:48 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="initObj" finished-at="2026-01-11T19:21:29 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:48 IST" name="initObj" finished-at="2026-02-03T11:06:48 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="finalact" finished-at="2026-01-11T19:21:29 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="initObj" finished-at="2026-01-11T19:21:29 IST" duration-ms="6" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method signature="KOD_05(java.lang.String,java.lang.String)[pri:5, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:29 IST" name="KOD_05" finished-at="2026-01-11T19:21:30 IST" duration-ms="1037" status="FAIL">
+        <test-method signature="KOD_05(java.lang.String,java.lang.String)[pri:5, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:48 IST" name="KOD_05" finished-at="2026-02-03T11:06:49 IST" duration-ms="1377" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -356,259 +810,56 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchWindowException">
-            <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//input[@placeholder='First Name']}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//input[@placeholder='First Name']}
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
-at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.sendKeys(Unknown Source)
-at a.org.base.BaseClass.passValue(BaseClass.java:90)
-at c.org.test.SignUpTest.KOD_05(SignUpTest.java:64)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_05 -->
-        <test-method signature="KOD_06(java.lang.String)[pri:6, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_06" finished-at="2026-01-11T19:21:30 IST" duration-ms="14" status="FAIL">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:49 IST" name="finalact" finished-at="2026-02-03T11:06:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:49 IST" name="initObj" finished-at="2026-02-03T11:06:49 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_06(java.lang.String)[pri:6, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:49 IST" name="KOD_06" finished-at="2026-02-03T11:06:50 IST" duration-ms="227" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[snehaseb@gmail.com]]>
+                <![CDATA[kl@gmail.com]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchWindowException">
-            <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=(//input[@type='email'])[2]}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=(//input[@type='email'])[2]}
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:353)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementsByXPath(RemoteWebDriver.java:432)
-at org.openqa.selenium.By$ByXPath.findElements(By.java:348)
-at org.openqa.selenium.support.pagefactory.ByChained.findElements(ByChained.java:69)
-at org.openqa.selenium.support.pagefactory.ByChained.findElement(ByChained.java:52)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.sendKeys(Unknown Source)
-at a.org.base.BaseClass.passValue(BaseClass.java:90)
-at c.org.test.SignUpTest.KOD_06(SignUpTest.java:76)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_06 -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="finalact" finished-at="2026-02-03T11:06:50 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method signature="KOD_07(java.lang.String)[pri:7, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_07" finished-at="2026-01-11T19:21:30 IST" duration-ms="17" status="FAIL">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="initObj" finished-at="2026-02-03T11:06:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_07(java.lang.String)[pri:7, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="KOD_07" finished-at="2026-02-03T11:06:50 IST" duration-ms="276" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Sneha@2003]]>
+                <![CDATA[Sneha90]]>
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchWindowException">
-            <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=(//input[@type='password'])[2]}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=(//input[@type='password'])[2]}
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-at org.openqa.selenium.remote.RemoteWebDriver.findElements(RemoteWebDriver.java:353)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementsByXPath(RemoteWebDriver.java:432)
-at org.openqa.selenium.By$ByXPath.findElements(By.java:348)
-at org.openqa.selenium.support.pagefactory.ByChained.findElements(ByChained.java:69)
-at org.openqa.selenium.support.pagefactory.ByChained.findElement(ByChained.java:52)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.sendKeys(Unknown Source)
-at a.org.base.BaseClass.passValue(BaseClass.java:90)
-at c.org.test.SignUpTest.KOD_07(SignUpTest.java:85)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_07 -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="finalact" finished-at="2026-02-03T11:06:50 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="initObj" finished-at="2026-02-03T11:06:50 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method signature="KOD_08(java.lang.String)[pri:8, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_08" finished-at="2026-01-11T19:21:30 IST" duration-ms="16" status="FAIL">
+        <test-method signature="KOD_08(java.lang.String)[pri:8, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="KOD_08" finished-at="2026-02-03T11:06:50 IST" duration-ms="256" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -616,373 +867,80 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
               </value>
             </param>
           </params>
-          <exception class="org.openqa.selenium.NoSuchWindowException">
-            <message>
-              <![CDATA[no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//input[@name='dob']}]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
-from unknown error: web view not found
-  (Session info: chrome=143.0.7499.193)
-Build info: version: '3.141.59', revision: 'e82be7d358', time: '2018-11-14T08:17:03'
-System info: host: 'LAPTOP-O80I609Q', ip: '172.16.103.53', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '24.0.2'
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\sneha\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61517}, goog:processID: 30176, javascriptEnabled: true, networkConnectionEnabled: false, pageLoadStrategy: normal, platform: WINDOWS, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 5a56160fe6711f9d1cc3cb436f1ad379
-*** Element info: {Using=xpath, value=//input[@name='dob']}
-at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:187)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:122)
-at org.openqa.selenium.remote.http.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:158)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:83)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:552)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:323)
-at org.openqa.selenium.remote.RemoteWebDriver.findElementByXPath(RemoteWebDriver.java:428)
-at org.openqa.selenium.By$ByXPath.findElement(By.java:353)
-at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:315)
-at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-at jdk.proxy2/jdk.proxy2.$Proxy13.sendKeys(Unknown Source)
-at a.org.base.BaseClass.passValue(BaseClass.java:90)
-at c.org.test.SignUpTest.KOD_08(SignUpTest.java:94)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.NoSuchWindowException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_08 -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="finalact" finished-at="2026-02-03T11:06:50 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="3" status="PASS">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="initObj" finished-at="2026-02-03T11:06:50 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method signature="KOD_09()[pri:9, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_09" finished-at="2026-01-11T19:21:30 IST" duration-ms="13" status="PASS">
+        <test-method signature="KOD_09()[pri:9, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="KOD_09" finished-at="2026-02-03T11:06:50 IST" duration-ms="130" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_09 -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="FAIL">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="finalact" finished-at="2026-02-03T11:06:50 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method signature="KOD_10()[pri:10, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_10" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="initObj" finished-at="2026-02-03T11:06:50 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_10()[pri:10, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="KOD_10" finished-at="2026-02-03T11:06:50 IST" duration-ms="125" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_10 -->
-        <test-method signature="KOD_11()[pri:11, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_11" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="finalact" finished-at="2026-02-03T11:06:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="initObj" finished-at="2026-02-03T11:06:50 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_11()[pri:11, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:50 IST" name="KOD_11" finished-at="2026-02-03T11:06:51 IST" duration-ms="121" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_11 -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:51 IST" name="finalact" finished-at="2026-02-03T11:06:51 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:51 IST" name="initObj" finished-at="2026-02-03T11:06:51 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method signature="KOD_13(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:13, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_13" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="FAIL">
-          <exception class="org.testng.TestNGException">
-            <message>
-              <![CDATA[
-Method public void c.org.test.SignUpTest.KOD_13(java.lang.String,java.lang.String,java.lang.String,java.lang.String) throws java.lang.InterruptedException requires a @DataProvider named : Kod_13]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.TestNGException: 
-Method public void c.org.test.SignUpTest.KOD_13(java.lang.String,java.lang.String,java.lang.String,java.lang.String) throws java.lang.InterruptedException requires a @DataProvider named : Kod_13
-at org.testng.internal.Parameters.findDataProvider(Parameters.java:532)
-at org.testng.internal.Parameters.handleParameters(Parameters.java:769)
-at org.testng.internal.Parameters.handleParameters(Parameters.java:734)
-at org.testng.internal.invokers.ParameterHandler.handleParameters(ParameterHandler.java:72)
-at org.testng.internal.invokers.ParameterHandler.createParameters(ParameterHandler.java:51)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:949)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.TestNGException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- KOD_13 -->
-        <test-method signature="KOD_12()[pri:12, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_12" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+        <test-method signature="KOD_12()[pri:12, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:51 IST" name="KOD_12" finished-at="2026-02-03T11:06:51 IST" duration-ms="113" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_12 -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:51 IST" name="finalact" finished-at="2026-02-03T11:06:51 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:51 IST" name="initObj" finished-at="2026-02-03T11:06:51 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method signature="KOD_14(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:14, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_14" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method signature="KOD_13(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:13, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:06:51 IST" name="KOD_13" finished-at="2026-02-03T11:07:09 IST" duration-ms="18429" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[Sekar]]>
+                <![CDATA[Sneha]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA[snehaseb@gmail.com]]>
+                <![CDATA[kl@gmail.com]]>
               </value>
             </param>
             <param index="2">
               <value>
-                <![CDATA[Sneha@2003]]>
+                <![CDATA[Sneha90]]>
               </value>
             </param>
             <param index="3">
@@ -991,55 +949,52 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
               </value>
             </param>
           </params>
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_13 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:09 IST" name="finalact" finished-at="2026-02-03T11:07:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:09 IST" name="initObj" finished-at="2026-02-03T11:07:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_14(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:14, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:09 IST" name="KOD_14" finished-at="2026-02-03T11:07:24 IST" duration-ms="15345" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sekar]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[kl@gmail.com]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[11132003]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_14 -->
-        <test-method signature="KOD_15(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:15, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_15" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:24 IST" name="finalact" finished-at="2026-02-03T11:07:24 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:24 IST" name="initObj" finished-at="2026-02-03T11:07:24 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_15(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:15, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:24 IST" name="KOD_15" finished-at="2026-02-03T11:07:38 IST" duration-ms="13776" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -1053,12 +1008,12 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             </param>
             <param index="2">
               <value>
-                <![CDATA[snehasekar]]>
+                <![CDATA[Snehasekar]]>
               </value>
             </param>
             <param index="3">
               <value>
-                <![CDATA[Sneha@2003]]>
+                <![CDATA[Sneha90]]>
               </value>
             </param>
             <param index="4">
@@ -1067,67 +1022,18 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
               </value>
             </param>
           </params>
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_15 -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:38 IST" name="finalact" finished-at="2026-02-03T11:07:38 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method signature="KOD_16(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:16, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="KOD_16" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:38 IST" name="initObj" finished-at="2026-02-03T11:07:38 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_16(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:16, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:38 IST" name="KOD_16" finished-at="2026-02-03T11:07:52 IST" duration-ms="13325" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -1141,7 +1047,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
             </param>
             <param index="2">
               <value>
-                <![CDATA[Sneha@2003]]>
+                <![CDATA[Sneha90]]>
               </value>
             </param>
             <param index="3">
@@ -1150,67 +1056,294 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
               </value>
             </param>
           </params>
-          <exception class="java.lang.AssertionError">
-            <message>
-              <![CDATA[The following asserts failed:
-Female gender is not select expected [true] but found [false]]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.AssertionError: The following asserts failed:
-Female gender is not select expected [true] but found [false]
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
-at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
-at c.org.test.SignUpTest.finalact(SignUpTest.java:28)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
-at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
-at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
-at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:805)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:781)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-at org.testng.TestRunner.privateRun(TestRunner.java:741)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- KOD_16 -->
-        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="initObj" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:52 IST" name="finalact" finished-at="2026-02-03T11:07:52 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:52 IST" name="initObj" finished-at="2026-02-03T11:07:52 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initObj -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method signature="KOD_17(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:17, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:07:52 IST" name="KOD_17" finished-at="2026-02-03T11:08:09 IST" duration-ms="16957" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sneha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sekar]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[nj@gamail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[11132003]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_17 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:09 IST" name="finalact" finished-at="2026-02-03T11:08:09 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
-        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@72967906]" started-at="2026-01-11T19:21:30 IST" name="finalact" finished-at="2026-01-11T19:21:30 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:09 IST" name="initObj" finished-at="2026-02-03T11:08:09 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_18(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:18, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:09 IST" name="KOD_18" finished-at="2026-02-03T11:08:28 IST" duration-ms="19076" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sneha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sekar]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[lop@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[12345]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[11132003]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_18 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:28 IST" name="finalact" finished-at="2026-02-03T11:08:28 IST" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:28 IST" name="initObj" finished-at="2026-02-03T11:08:28 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_19(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:19, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:28 IST" name="KOD_19" finished-at="2026-02-03T11:08:49 IST" duration-ms="21550" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sneha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sekar]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[lop@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[11132026]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_19 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:49 IST" name="finalact" finished-at="2026-02-03T11:08:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:49 IST" name="initObj" finished-at="2026-02-03T11:08:49 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="KOD_20(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:20, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:08:49 IST" name="KOD_20" finished-at="2026-02-03T11:09:02 IST" duration-ms="12518" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Sneha]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sekar]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[lop@gmail.com]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[Sneha90]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[11132003]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- KOD_20 -->
+        <test-method is-config="true" signature="finalact()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:09:02 IST" name="finalact" finished-at="2026-02-03T11:09:02 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalact -->
+        <test-method is-config="true" signature="close()[pri:0, instance:c.org.test.SignUpTest@1aafa419]" started-at="2026-02-03T11:09:02 IST" name="close" finished-at="2026-02-03T11:09:02 IST" duration-ms="343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
       </class> <!-- c.org.test.SignUpTest -->
+      <class name="c.org.test.CategoryDropDownTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:09:56 IST" name="setup" finished-at="2026-02-03T11:10:16 IST" duration-ms="20818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:16 IST" name="initObj" finished-at="2026-02-03T11:10:16 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_32()[pri:1, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:16 IST" name="kod_32" finished-at="2026-02-03T11:10:16 IST" duration-ms="49" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_32 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:16 IST" name="finalAct" finished-at="2026-02-03T11:10:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:16 IST" name="initObj" finished-at="2026-02-03T11:10:16 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_33()[pri:2, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:16 IST" name="kod_33" finished-at="2026-02-03T11:10:17 IST" duration-ms="34" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_33 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:17 IST" name="finalAct" finished-at="2026-02-03T11:10:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_34()[pri:3, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:17 IST" name="kod_34" finished-at="2026-02-03T11:10:17 IST" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_34 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:17 IST" name="initObj" finished-at="2026-02-03T11:10:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:17 IST" name="finalAct" finished-at="2026-02-03T11:10:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_35()[pri:4, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:17 IST" name="kod_35" finished-at="2026-02-03T11:10:19 IST" duration-ms="2030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_35 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:17 IST" name="initObj" finished-at="2026-02-03T11:10:17 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:19 IST" name="finalAct" finished-at="2026-02-03T11:10:19 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:19 IST" name="initObj" finished-at="2026-02-03T11:10:19 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method signature="kod_36(java.lang.String)[pri:5, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:19 IST" name="kod_36" finished-at="2026-02-03T11:10:23 IST" duration-ms="4096" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[T-shirt]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_36 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:23 IST" name="finalAct" finished-at="2026-02-03T11:10:23 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_37()[pri:6, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:23 IST" name="kod_37" finished-at="2026-02-03T11:10:28 IST" duration-ms="5433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_37 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:23 IST" name="initObj" finished-at="2026-02-03T11:10:23 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:28 IST" name="finalAct" finished-at="2026-02-03T11:10:28 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_38()[pri:7, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:28 IST" name="kod_38" finished-at="2026-02-03T11:10:36 IST" duration-ms="8096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_38 -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:28 IST" name="initObj" finished-at="2026-02-03T11:10:28 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="initObj()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:36 IST" name="initObj" finished-at="2026-02-03T11:10:36 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initObj -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:36 IST" name="finalAct" finished-at="2026-02-03T11:10:36 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method signature="kod_39(java.lang.String)[pri:8, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:36 IST" name="kod_39" finished-at="2026-02-03T11:10:44 IST" duration-ms="7766" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[bb cream]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- kod_39 -->
+        <test-method is-config="true" signature="finalAct()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:44 IST" name="finalAct" finished-at="2026-02-03T11:10:44 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finalAct -->
+        <test-method is-config="true" signature="close()[pri:0, instance:c.org.test.CategoryDropDownTest@55141def]" started-at="2026-02-03T11:10:44 IST" name="close" finished-at="2026-02-03T11:10:44 IST" duration-ms="402" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- close -->
+      </class> <!-- c.org.test.CategoryDropDownTest -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

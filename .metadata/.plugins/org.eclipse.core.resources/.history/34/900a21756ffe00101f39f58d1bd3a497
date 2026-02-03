@@ -1,0 +1,17 @@
+package b.org.pages;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
+
+import a.org.base.BaseClass;
+
+public class SearchBar extends BaseClass
+{
+	public SearchBar(WebDriver driver)
+	{
+		this.driver = driver;
+		PageFactory.initElements(driver, this);
+	}
+	
+	
+}

@@ -1,15 +1,16 @@
 package a.org.base;
 
+import java.awt.AWTException;
+import java.awt.Robot;
+import java.awt.event.KeyEvent;
 import java.util.concurrent.TimeUnit;
 
-import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.interactions.Actions;
-import org.openqa.selenium.support.ui.ExpectedCondition;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
@@ -20,6 +21,7 @@ public class BaseClass
 	protected WebDriver driver;
 	protected JavascriptExecutor js;
 	protected WebDriverWait wait;
+	protected Robot r;
 	
 	
 	public void initializeDriver(String browser_name,int sec)
@@ -147,9 +149,9 @@ public class BaseClass
 		
 	}
 	
-	public void getmsg(WebElement ref)
+	public String getmsg(WebElement ref)
 	{
-		ref.getText();
+		return ref.getText();
 	}
 	
 	public void logOut(WebElement ref,WebElement ref_logout)
@@ -167,6 +169,33 @@ public class BaseClass
 		wait = new WebDriverWait(driver,sec);
 		return wait.until(ExpectedConditions.visibilityOf(ref));
 	}
+	
+	public String curent_url()
+	{
+		return driver.getCurrentUrl();
+	}
+	
+	public boolean scrollDown(WebElement ref)
+	{
+		try 
+		{
+		js = (JavascriptExecutor)driver;
+		js.executeScript("arguments[0].scrollIntoView(true)",ref);
+		return true;
+		}
+		catch(Exception e)
+		{
+			return false;
+		}
+	}
+	
+	public void keyboardAction() throws AWTException
+	{
+		r = new Robot();
+		r.keyPress(KeyEvent.VK_ENTER);				
+	}
+	
+	
 
 }
 

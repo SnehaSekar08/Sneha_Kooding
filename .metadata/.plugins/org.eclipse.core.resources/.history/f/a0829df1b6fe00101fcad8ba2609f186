@@ -1,0 +1,35 @@
+package c.org.test;
+
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+import b.org.pages.SearchBar;
+
+
+public class SearchBarTest extends MainClass
+{
+	SearchBar search;
+	SoftAssert s;
+	
+	
+	@BeforeMethod
+	public void initObj()
+	{
+		search = new SearchBar(driver);
+		s = new SoftAssert();
+	}
+	
+	@AfterMethod
+	public void finalact()
+	{
+		s.assertAll();
+	}
+	
+	@Test(priority=1)
+	public void kod_21()
+	{
+		
+	}
+}

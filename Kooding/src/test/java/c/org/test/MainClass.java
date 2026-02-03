@@ -2,6 +2,7 @@ package c.org.test;
 
 
 
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 
 
@@ -18,11 +19,11 @@ public class MainClass extends BaseClass
 	
 	
 	
-//	@AfterClass
-//	public void close()
-//	{
-//		toQuite();
-//	}
+	@AfterClass
+	public void close()
+	{
+		toQuite();
+	}
 	
 
 }

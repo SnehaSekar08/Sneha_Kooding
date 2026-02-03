@@ -1,0 +1,28 @@
+package c.org.test;
+
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
+import org.testng.asserts.SoftAssert;
+
+import b.org.pages.AddToBag;
+import b.org.pages.SignUpPage;
+
+public class AddToBagTest extends MainClass
+{
+	AddToBag bag;
+	SoftAssert s;
+	
+	
+	@BeforeMethod
+	public void initObj()
+	{
+		bag = new AddToBag(driver);
+		s = new SoftAssert();
+	}
+	
+	@AfterMethod
+	public void finalact()
+	{
+		s.assertAll();
+	}
+}

@@ -1,0 +1,8 @@
+package b.org.pages;
+
+import a.org.base.BaseClass;
+
+public class SearchBar extends BaseClass
+{
+	public SearchBar
+}

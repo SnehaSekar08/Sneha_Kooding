@@ -1,0 +1,42 @@
+package c.org.test;
+
+import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeMethod;
+import org.testng.annotations.Test;
+import org.testng.asserts.SoftAssert;
+
+import b.org.pages.AddToBag;
+
+public class AddToBagTest extends MainClass 
+{
+	AddToBag bag;
+	SoftAssert s;
+	
+	@BeforeMethod
+	public void initObj()
+	{
+		bag = new AddToBag(driver);
+		s = new SoftAssert();
+	}
+	
+	@AfterMethod
+	public void finalAct()
+	{
+		s.assertAll();
+	}
+	
+	@Test(priority =1)
+	public void kod_61()
+	{
+		passValue(bag.search_visible, "jeogori");
+		clicking(bag.clk_search);
+		clicking(bag.prod_1);
+		clicking(bag.prod_1_clr_dd);
+		clicking(bag.prod_1_clr);
+		clicking(bag.prod_1_size_dd);
+		clicking(bag.prod_1_size);
+		clicking(bag.prod_1_btn);
+		boolean Kod_61 = visibilityCheck(bag.added_msg);
+		s.assertTrue(Kod_61);
+	}
+}

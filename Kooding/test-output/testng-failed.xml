@@ -2,35 +2,37 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Test(failed)">
-    <parameter name="psw" value="Sneha@2003"/>
-    <parameter name="dob" value="11132003"/>
+    <parameter name="invalid_email_2" value="hgy@gmail.com"/>
+    <parameter name="invalid_psw_2" value="sasmndkh"/>
     <parameter name="last_name" value="Sekar"/>
+    <parameter name="re_email" value="lop@gmail.com"/>
+    <parameter name="data_2" value="bb cream"/>
+    <parameter name="invalid_email" value="Snehasekar"/>
+    <parameter name="data_1" value="T-shirt"/>
+    <parameter name="psw" value="Sneha90"/>
+    <parameter name="dob" value="11132003"/>
+    <parameter name="val_2" value="Coa"/>
+    <parameter name="spell_email" value="nj@gamail.com"/>
+    <parameter name="val_3" value="Chilli paste"/>
+    <parameter name="attribute_name" value="placeholder"/>
+    <parameter name="invalid_dob" value="11132026"/>
     <parameter name="first_name" value="Sneha"/>
-    <parameter name="invalid_email" value="snehasekar"/>
-    <parameter name="email" value="snehaseb@gmail.com"/>
+    <parameter name="less_psw" value="12345"/>
+    <parameter name="val_brand" value="kodak"/>
+    <parameter name="email" value="kl@gmail.com"/>
+    <parameter name="val_1" value="Coat"/>
     <classes>
-      <class name="c.org.test.SignUpTest">
+      <class name="c.org.test.SignInTest">
         <methods>
-          <include name="KOD_06" invocation-numbers="0"/>
-          <include name="KOD_14"/>
-          <include name="KOD_03"/>
-          <include name="KOD_15"/>
-          <include name="KOD_04"/>
-          <include name="KOD_12"/>
-          <include name="KOD_01"/>
-          <include name="KOD_07" invocation-numbers="0"/>
-          <include name="KOD_08" invocation-numbers="0"/>
-          <include name="KOD_16"/>
-          <include name="KOD_05" invocation-numbers="0"/>
-          <include name="finalact"/>
+          <include name="kod_49" invocation-numbers="0"/>
+          <include name="kod_51" invocation-numbers="0"/>
           <include name="initObj"/>
           <include name="setup"/>
-          <include name="KOD_13"/>
-          <include name="KOD_02"/>
-          <include name="KOD_10"/>
-          <include name="KOD_11"/>
+          <include name="kod_57" invocation-numbers="0"/>
+          <include name="finalAct"/>
+          <include name="close"/>
         </methods>
-      </class> <!-- c.org.test.SignUpTest -->
+      </class> <!-- c.org.test.SignInTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

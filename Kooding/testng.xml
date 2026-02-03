@@ -4,13 +4,34 @@
   <test thread-count="5" name="Test">
   <parameter name="first_name" value="Sneha"></parameter>
   <parameter name="last_name" value="Sekar"></parameter>
-  <parameter name="email" value="snehaseb@gmail.com"></parameter>
-  <parameter name="psw" value="Sneha@2003"></parameter>
+  <parameter name="email" value="kl@gmail.com"></parameter>
+  <parameter name="psw" value="Sneha90"></parameter>
   <parameter name="dob" value="11132003"></parameter>
-  <parameter name="invalid_email" value="snehasekar"></parameter>
-  <classes>
-  <class name="c.org.test.MainClass"></class>
-  <class name="c.org.test.SignUpTest"></class>
-  </classes>
+  <parameter name="invalid_email" value="Snehasekar"></parameter>
+  <parameter name="spell_email" value="nj@gamail.com"></parameter>
+  <parameter name="re_email" value="lop@gmail.com"></parameter>
+  <parameter name="less_psw" value="12345"></parameter>
+  <parameter name="invalid_dob" value="11132026"></parameter>
+  
+  <parameter name="attribute_name" value="placeholder"></parameter>
+  <parameter name="val_1" value="Coat"></parameter>
+  <parameter name="val_2" value="Coa"></parameter>
+  <parameter name="val_3" value="Chilli paste"></parameter>
+  <parameter name="val_brand" value="kodak"></parameter>
+  
+  <parameter name="data_1" value="T-shirt"></parameter>
+  <parameter name="data_2" value="bb cream"></parameter>
+  
+  <parameter name="invalid_email_2" value="hgy@gmail.com"></parameter>
+  <parameter name="invalid_psw_2" value="sasmndkh"></parameter>
+  
+  
+    <classes>
+    <class name="c.org.test.MainClass"></class>
+	<class name="c.org.test.SignUpTest"></class>
+	<class name="c.org.test.SearchBarTest"></class>
+	<class name="c.org.test.CategoryDropDownTest"></class>
+    <class name="c.org.test.SignInTest"></class>
+    </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
